@@ -107,11 +107,11 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 26px;
+            gap: 24px;
         }
 
         .nav-links a {
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             font-weight: 500;
             color: var(--text-muted);
             transition: color 0.2s;
@@ -439,6 +439,7 @@
             display: grid;
             grid-template-columns: repeat(5, 1fr);
             gap: 18px;
+            margin-bottom: 52px;
         }
 
         .leader-card {
@@ -494,6 +495,69 @@
             color: var(--blue-accent);
             font-weight: 500;
             text-decoration: underline;
+        }
+
+        .faculty-group-heading {
+            font-size: 1.25rem;
+            color: var(--navy-deep);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 40px;
+        }
+
+        .faculty-card {
+            background: var(--white);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faculty-initials {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: var(--blue-light);
+            color: var(--navy-primary);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 2px solid #C8DCF2;
+            overflow: hidden;
+        }
+
+        .faculty-initials img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .faculty-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--navy-deep);
+            margin-bottom: 3px;
+        }
+
+        .faculty-affiliation {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.4;
         }
 
         /* --- Past Courses & Visual Archive --- */
@@ -881,14 +945,14 @@
         /* --- Responsive --- */
         @media (max-width: 960px) {
             .hero-grid, .days-grid, .venue-grid, .footer-grid { grid-template-columns: 1fr; }
-            .stations-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .stations-grid, .gallery-grid, .faculty-grid { grid-template-columns: repeat(2, 1fr); }
             .leadership-grid { grid-template-columns: repeat(2, 1fr); }
             .editions-summary, .pricing-grid { grid-template-columns: 1fr; }
             .nav-links { display: none; }
         }
 
         @media (max-width: 600px) {
-            .hero-meta-grid, .stations-grid, .leadership-grid, .gallery-grid { grid-template-columns: 1fr; }
+            .hero-meta-grid, .stations-grid, .leadership-grid, .gallery-grid, .faculty-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -907,7 +971,7 @@
 
             <div class="nav-links">
                 <a href="#curriculum">2027 Curriculum</a>
-                <a href="#leadership">Directors &amp; Advisors</a>
+                <a href="#leadership">Faculty</a>
                 <a href="#legacy">Past Courses</a>
                 <a href="#venue">Venue &amp; Travel</a>
                 <a href="#register" class="nav-cta">Register Now</a>
@@ -1028,13 +1092,13 @@
         </div>
     </section>
 
-    <!-- Leadership & Scientific Advisors -->
+    <!-- Leadership & Faculty -->
     <section id="leadership" class="section-alt">
         <div class="container">
             <div class="section-header">
-                <span class="section-kicker">Organising Committee</span>
-                <h2>Course Directors &amp; Scientific Advisors</h2>
-                <p>2027 National &amp; International Faculty announcements will be published here as confirmations are finalised.</p>
+                <span class="section-kicker">Organising Committee &amp; Faculty</span>
+                <h2>Course Leadership &amp; Confirmed Faculty</h2>
+                <p>Bringing together experienced UK and international laryngologists, airway and voice surgeons, and speech &amp; language pathology specialists.</p>
             </div>
 
             <div class="leadership-grid">
@@ -1075,6 +1139,110 @@
                     <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
                 </div>
             </div>
+
+            <!-- International Faculty -->
+            <h3 class="faculty-group-heading">International Faculty</h3>
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <div class="faculty-initials">SG</div>
+                    <div>
+                        <div class="faculty-name">Sachin Gandhi</div>
+                        <div class="faculty-affiliation">Dinanath Mangeshkar Hospital, Pune, India</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">MS</div>
+                    <div>
+                        <div class="faculty-name">Meet Sheth</div>
+                        <div class="faculty-affiliation">Oman</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">GM</div>
+                    <div>
+                        <div class="faculty-name">Guan-Min Ho (Floyd)</div>
+                        <div class="faculty-affiliation">Taiwan &amp; Austria • Aprevent / VOIS Implant Founder</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">TY</div>
+                    <div>
+                        <div class="faculty-name">Taner Yilmaz</div>
+                        <div class="faculty-affiliation">Turkey</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">ES</div>
+                    <div>
+                        <div class="faculty-name">Elisabeth Sjögren</div>
+                        <div class="faculty-affiliation">Leiden University, The Netherlands</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">BP</div>
+                    <div>
+                        <div class="faculty-name">Bimantha Perera</div>
+                        <div class="faculty-affiliation">Sri Lanka</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UK Faculty -->
+            <h3 class="faculty-group-heading">UK Faculty</h3>
+            <div class="faculty-grid" style="margin-bottom:0;">
+                <div class="faculty-card">
+                    <div class="faculty-initials">NP</div>
+                    <div>
+                        <div class="faculty-name">Nimesh Patel</div>
+                        <div class="faculty-affiliation">Southampton, UK</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">DC</div>
+                    <div>
+                        <div class="faculty-name">Declan Costello</div>
+                        <div class="faculty-affiliation">Wexham Park, UK</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">MC</div>
+                    <div>
+                        <div class="faculty-name">Matt Cherko</div>
+                        <div class="faculty-affiliation">Reading, UK</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">BC</div>
+                    <div>
+                        <div class="faculty-name">Ben Cosway</div>
+                        <div class="faculty-affiliation">Newcastle, UK</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">JR</div>
+                    <div>
+                        <div class="faculty-name">Justin Roe</div>
+                        <div class="faculty-affiliation">Speech &amp; Language Therapist • The Royal Marsden, UK</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">SH</div>
+                    <div>
+                        <div class="faculty-name">Shiying Hey</div>
+                        <div class="faculty-affiliation">Guy's and St Thomas', London, UK</div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1084,7 +1252,7 @@
             <div class="section-header">
                 <span class="section-kicker">Established Track Record</span>
                 <h2>Past Courses &amp; Delegate Legacy</h2>
-                <p>Building on three consecutive sold-out courses at the KARL STORZ Training &amp; Technology Centre, consistently rated among the most practical hands-on laryngology courses in the UK.</p>
+                <p>Building on three consecutive courses at the KARL STORZ Training &amp; Technology Centre, consistently praised for structured faculty supervision and hands-on practical training.</p>
             </div>
 
             <div class="editions-summary">
@@ -1092,7 +1260,7 @@
                     <div>
                         <div class="edition-year">3rd Edition • 18–19 June 2026</div>
                         <h3>3rd Midlands Laryngology Course</h3>
-                        <p>Welcomed international faculty from the USA, Europe, and the Middle East alongside leading UK specialists. Awarded 13 ENT UK CPD points (dissectors) with 36 delegate evaluations praising the parallel CO₂ and VOIS stations.</p>
+                        <p>Welcomed international faculty from the USA, Europe, and the Middle East alongside leading UK specialists. Awarded 13 ENT UK CPD points (dissectors) with 36 completed delegate feedback forms.</p>
                     </div>
                     <a href="programmes/3rd-mlc-programme-2026.pdf" target="_blank" rel="noopener" class="pdf-link">📄 View 2026 Programme (PDF)</a>
                 </div>
@@ -1110,7 +1278,7 @@
                     <div>
                         <div class="edition-year">1st Edition • Inaugural Course</div>
                         <h3>1st Midlands Laryngology Course</h3>
-                        <p>Established our signature small-group dissection blueprint at KARL STORZ Slough, pairing high-definition endoscopic simulation with supervised porcine laryngeal framework surgery.</p>
+                        <p>Established our small-group dissection blueprint at KARL STORZ Slough, pairing endoscopic simulation with supervised porcine laryngeal framework training.</p>
                     </div>
                     <span class="pdf-link" style="background:var(--ice-tint); color:var(--text-muted);">Inaugural Archive Below</span>
                 </div>
@@ -1315,7 +1483,7 @@
                     <div class="footer-title">Quick Navigation</div>
                     <ul class="footer-links">
                         <li><a href="#curriculum">2027 Curriculum &amp; Stations</a></li>
-                        <li><a href="#leadership">Directors &amp; Advisors</a></li>
+                        <li><a href="#leadership">Directors &amp; Faculty</a></li>
                         <li><a href="#legacy">Past Courses Archive</a></li>
                         <li><a href="#register">Fees &amp; Registration</a></li>
                         <li><a href="#venue">Venue &amp; Parking</a></li>
