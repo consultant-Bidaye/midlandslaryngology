@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>4th Midlands Laryngology Course | 1–2 July 2027 | Slough, UK</title>
-    <meta name="description" content="4th Midlands Laryngology Course (1–2 July 2027) at KARL STORZ Training & Technology Centre, Slough. Didactic lectures and hands-on laryngeal dissection led by national and international faculty.">
-    <link rel="icon" type="image/png" href="images/larynx-logo.png">
+    <meta name="description" content="4th Midlands Laryngology Course (1–2 July 2027) at KARL STORZ Training &amp; Technology Centre, Slough. Didactic lectures and hands-on laryngeal dissection led by national and international faculty.">
+    <link rel="icon" type="image/png" href="larynx-logo.png">
 
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -137,7 +137,7 @@
         .hero {
             position: relative;
             background: linear-gradient(135deg, rgba(7, 22, 43, 0.94) 0%, rgba(15, 41, 74, 0.90) 60%, rgba(22, 60, 110, 0.88) 100%),
-                        url('images/mlc3-group.jpg') center/cover no-repeat;
+                        url('mlc3-group.jpg') center/cover no-repeat;
             color: var(--white);
             padding: 92px 0 100px;
             overflow: hidden;
@@ -434,7 +434,7 @@
             color: var(--text-muted);
         }
 
-        /* --- Leadership & Faculty --- */
+        /* --- Leadership, Chairs & Faculty --- */
         .leadership-grid {
             display: grid;
             grid-template-columns: repeat(5, 1fr);
@@ -446,14 +446,17 @@
             background: var(--white);
             border: 1px solid var(--border-subtle);
             border-radius: var(--radius-md);
-            padding: 24px 16px;
+            padding: 22px 14px;
             text-align: center;
             box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         .leader-avatar {
-            width: 76px;
-            height: 76px;
+            width: 84px;
+            height: 84px;
             border-radius: 50%;
             background: var(--blue-light);
             color: var(--navy-primary);
@@ -463,7 +466,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 14px;
+            margin: 0 auto 12px;
             border: 2px solid var(--border-subtle);
             overflow: hidden;
         }
@@ -472,6 +475,7 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: top center;
         }
 
         .leader-role {
@@ -485,9 +489,16 @@
 
         .leader-name {
             font-weight: 700;
-            font-size: 0.98rem;
+            font-size: 0.96rem;
             color: var(--navy-deep);
             margin-bottom: 4px;
+        }
+
+        .leader-detail {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.38;
+            margin-bottom: 6px;
         }
 
         .leader-link {
@@ -495,6 +506,7 @@
             color: var(--blue-accent);
             font-weight: 500;
             text-decoration: underline;
+            margin-top: auto;
         }
 
         .faculty-group-heading {
@@ -524,8 +536,8 @@
         }
 
         .faculty-initials {
-            width: 56px;
-            height: 56px;
+            width: 68px;
+            height: 68px;
             border-radius: 50%;
             background: var(--blue-light);
             color: var(--navy-primary);
@@ -544,6 +556,7 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: top center;
         }
 
         .faculty-name {
@@ -800,10 +813,11 @@
 
         .tickettailor-box {
             background: var(--white);
-            border: 2px dashed #B8C9DF;
+            border: 1px solid var(--border-subtle);
             border-radius: var(--radius-lg);
-            padding: 44px 28px;
+            padding: 36px 28px;
             text-align: center;
+            box-shadow: var(--shadow-sm);
         }
 
         .tickettailor-box h3 {
@@ -814,8 +828,13 @@
 
         .tickettailor-box p {
             color: var(--text-muted);
-            max-width: 620px;
+            max-width: 640px;
             margin: 0 auto 24px;
+        }
+
+        .tt-widget {
+            max-width: 920px;
+            margin: 0 auto;
         }
 
         /* --- Venue & Logistics --- */
@@ -970,7 +989,7 @@
     <nav class="navbar">
         <div class="container nav-inner">
             <a href="#" class="brand">
-                <img src="images/larynx-logo.png" alt="Midlands Laryngology Course Crest" class="brand-logo">
+                <img src="larynx-logo.png" alt="Midlands Laryngology Course Crest" class="brand-logo">
                 <div class="brand-text">
                     <span class="brand-title">Midlands Laryngology</span>
                     <span class="brand-sub">Surgical Training Course</span>
@@ -979,7 +998,7 @@
 
             <div class="nav-links">
                 <a href="#curriculum">2027 Curriculum</a>
-                <a href="#leadership">Faculty</a>
+                <a href="#leadership">Chairs &amp; Faculty</a>
                 <a href="#legacy">Past Courses</a>
                 <a href="#venue">Venue &amp; Travel</a>
                 <a href="#register" class="nav-cta">Register Now</a>
@@ -1019,9 +1038,9 @@
             </div>
 
             <div class="hero-card">
-                <img src="images/larynx-logo.png" alt="Midlands Laryngology Emblem" class="hero-crest-img">
+                <img src="larynx-logo.png" alt="Midlands Laryngology Emblem" class="hero-crest-img">
                 <h3>Course Leadership</h3>
-                <p>Directed by UK consultant laryngologists alongside an international scientific advisory board.</p>
+                <p>Directed by UK consultant laryngologists alongside ENT UK leadership and scientific chairs.</p>
                 <div class="director-list">
                     <div class="director-row">
                         <span>Course Director</span>
@@ -1032,8 +1051,8 @@
                         <strong>Mr Mriganka De</strong>
                     </div>
                     <div class="director-row">
-                        <span>Scientific Advisors</span>
-                        <strong>Prof. Bindy Sahota • Prof. Taran Tatla • Prof. B. Nirmal Kumar</strong>
+                        <span>Chairs</span>
+                        <strong>Prof. Bindy Sahota • Prof. Taran Tatla (ENT UK President) • Prof. B. Nirmal Kumar (ENT UK Foundation)</strong>
                     </div>
                 </div>
             </div>
@@ -1100,51 +1119,60 @@
         </div>
     </section>
 
-    <!-- Leadership & Faculty -->
+    <!-- Leadership, Chairs & Faculty -->
     <section id="leadership" class="section-alt">
         <div class="container">
             <div class="section-header">
-                <span class="section-kicker">Organising Committee &amp; Faculty</span>
-                <h2>Course Leadership &amp; Faculty</h2>
-                <p>Bringing together experienced UK and international laryngologists, airway and voice surgeons, and speech &amp; language pathology specialists.</p>
+                <span class="section-kicker">Organising Committee, Chairs &amp; Faculty</span>
+                <h2>Course Directors, Chairs &amp; Faculty</h2>
+                <p>Bringing together experienced UK and international laryngologists, airway and voice surgeons, ENT UK leadership, and speech &amp; language pathology specialists.</p>
             </div>
 
             <div class="leadership-grid">
                 <div class="leader-card">
                     <div class="leader-avatar">
-                        <img src="images/director-bidaye.jpg" alt="Mr Rohan Bidaye">
+                        <img src="director-bidaye.jpg" alt="Mr Rohan Bidaye" onerror="this.style.display='none'; this.parentElement.textContent='RB';">
                     </div>
                     <div class="leader-role">Course Director</div>
                     <div class="leader-name">Mr Rohan Bidaye</div>
-                    <a href="https://www.thebidayeentsurgery.com" target="_blank" rel="noopener" class="leader-link">Clinical Practice Profile ↗</a>
+                    <div class="leader-detail">Consultant ENT Surgeon &amp; Laryngologist • midlandslaryngology.com</div>
+                    <a href="https://midlandslaryngology.com" target="_blank" rel="noopener" class="leader-link">Course Website ↗</a>
                 </div>
 
                 <div class="leader-card">
-                    <div class="leader-avatar">MD</div>
+                    <div class="leader-avatar">
+                        <img src="faculty-de.jpg" alt="Mr Mriganka De" onerror="this.style.display='none'; this.parentElement.textContent='MD';">
+                    </div>
                     <div class="leader-role">Course Co-Director</div>
-                    <div class="leader-name">Mr Mriganka De</div>
-                    <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Consultant ENT Surgeon</span>
+                    <div class="leader-name">Mr Mriganka De, FRCS (ORL-HNS)</div>
+                    <div class="leader-detail">Consultant ENT, Head &amp; Neck Surgeon • University Hospitals Birmingham NHS Foundation Trust, UK</div>
                 </div>
 
                 <div class="leader-card">
-                    <div class="leader-avatar">BS</div>
-                    <div class="leader-role">Scientific Advisor</div>
-                    <div class="leader-name">Prof. Bindy Sahota</div>
-                    <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
+                    <div class="leader-avatar">
+                        <img src="Bindy Sahota_2.jpg" alt="Prof. Bindy Sahota" onerror="this.style.display='none'; this.parentElement.textContent='BS';">
+                    </div>
+                    <div class="leader-role">Chair</div>
+                    <div class="leader-name">Prof. Bindy Sahota, MD, FRCS (ORL-HNS)</div>
+                    <div class="leader-detail">Professor &amp; Consultant ENT, Head &amp; Neck &amp; Robotic Surgeon • Spire Leicester &amp; Nuffield Health Leicester, UK</div>
                 </div>
 
                 <div class="leader-card">
-                    <div class="leader-avatar">TT</div>
-                    <div class="leader-role">Scientific Advisor</div>
-                    <div class="leader-name">Prof. Taran Tatla</div>
-                    <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
+                    <div class="leader-avatar">
+                        <img src="faculty-tatla.jpg" alt="Prof. Taran Tatla" onerror="this.style.display='none'; this.parentElement.textContent='TT';">
+                    </div>
+                    <div class="leader-role">Chair • ENT UK President</div>
+                    <div class="leader-name">Prof. Taran Tatla, PhD, FRCS (ORL-HNS)</div>
+                    <div class="leader-detail">President, ENT UK • Consultant ENT, Head &amp; Neck Surgeon • London North West University Healthcare NHS Trust, UK</div>
                 </div>
 
                 <div class="leader-card">
-                    <div class="leader-avatar">NK</div>
-                    <div class="leader-role">Scientific Advisor</div>
+                    <div class="leader-avatar">
+                        <img src="faculty-kumar.jpg" alt="Prof. B. Nirmal Kumar" onerror="this.style.display='none'; this.parentElement.textContent='NK';">
+                    </div>
+                    <div class="leader-role">Chair • ENT UK Foundation</div>
                     <div class="leader-name">Prof. B. Nirmal Kumar</div>
-                    <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
+                    <div class="leader-detail">Chair, ENT UK Foundation &amp; Former ENT UK President • Consultant ENT Surgeon • Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust, UK</div>
                 </div>
             </div>
 
@@ -1152,7 +1180,9 @@
             <h3 class="faculty-group-heading">International Faculty</h3>
             <div class="faculty-grid">
                 <div class="faculty-card">
-                    <div class="faculty-initials">SG</div>
+                    <div class="faculty-initials">
+                        <img src="faculty-gandhi.jpg" alt="Dr Sachin Gandhi" onerror="this.style.display='none'; this.parentElement.textContent='SG';">
+                    </div>
                     <div>
                         <div class="faculty-name">Dr Sachin Gandhi, MS, FRCS</div>
                         <div class="faculty-role">Director, Department of Laryngology</div>
@@ -1161,7 +1191,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">MS</div>
+                    <div class="faculty-initials">
+                        <img src="Meet Sheth_2.jpg" alt="Dr Meet Sheth" onerror="this.style.display='none'; this.parentElement.textContent='MS';">
+                    </div>
                     <div>
                         <div class="faculty-name">Dr Meet Sheth</div>
                         <div class="faculty-role">Otolaryngology &amp; Laryngology Specialist</div>
@@ -1170,7 +1202,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">GM</div>
+                    <div class="faculty-initials">
+                        <img src="Guan Min Ho_2.jpg" alt="Prof. Dr. Guan-Min Ho" onerror="this.style.display='none'; this.parentElement.textContent='GM';">
+                    </div>
                     <div>
                         <div class="faculty-name">Prof. Dr. Guan-Min Ho (Floyd), MD, PhD</div>
                         <div class="faculty-role">Otorhinolaryngologist • Co-Founder &amp; CEO, APrevent Medical</div>
@@ -1179,7 +1213,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">TY</div>
+                    <div class="faculty-initials">
+                        <img src="faculty-yilmaz.jpg" alt="Prof. Dr. Taner Yılmaz" onerror="this.style.display='none'; this.parentElement.textContent='TY';">
+                    </div>
                     <div>
                         <div class="faculty-name">Prof. Dr. Taner Yılmaz, MD</div>
                         <div class="faculty-role">Professor of Otorhinolaryngology–Head &amp; Neck Surgery</div>
@@ -1188,7 +1224,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">ES</div>
+                    <div class="faculty-initials">
+                        <img src="Elizabeth Sjogren_2.jpg" alt="Prof. Dr. Elisabeth Sjögren" onerror="this.style.display='none'; this.parentElement.textContent='ES';">
+                    </div>
                     <div>
                         <div class="faculty-name">Prof. Dr. Elisabeth Sjögren, MD, PhD</div>
                         <div class="faculty-role">Laryngologist &amp; ENT Surgeon</div>
@@ -1197,7 +1235,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">BP</div>
+                    <div class="faculty-initials">
+                        <img src="Bimantha Parera_2.jpg" alt="Dr Bimantha Perera" onerror="this.style.display='none'; this.parentElement.textContent='BP';">
+                    </div>
                     <div>
                         <div class="faculty-name">Dr Bimantha Perera</div>
                         <div class="faculty-role">Consultant ENT &amp; Head and Neck Surgeon</div>
@@ -1210,7 +1250,9 @@
             <h3 class="faculty-group-heading">UK Faculty</h3>
             <div class="faculty-grid" style="margin-bottom:0;">
                 <div class="faculty-card">
-                    <div class="faculty-initials">NP</div>
+                    <div class="faculty-initials">
+                        <img src="faculty-patel.jpg" alt="Mr Nimesh Patel" onerror="this.style.display='none'; this.parentElement.textContent='NP';">
+                    </div>
                     <div>
                         <div class="faculty-name">Mr Nimesh Patel, MBChB, MSc, FRCS (ORL-HNS)</div>
                         <div class="faculty-role">Consultant ENT, Head &amp; Neck &amp; Laryngology Surgeon</div>
@@ -1219,7 +1261,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">DC</div>
+                    <div class="faculty-initials">
+                        <img src="Declan Costello_2.jpg" alt="Mr Declan Costello" onerror="this.style.display='none'; this.parentElement.textContent='DC';">
+                    </div>
                     <div>
                         <div class="faculty-name">Mr Declan Costello, MA, MBBS, FRCS (ORL-HNS)</div>
                         <div class="faculty-role">Consultant ENT Surgeon &amp; Laryngologist</div>
@@ -1228,7 +1272,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">MC</div>
+                    <div class="faculty-initials">
+                        <img src="matt-cherko-specialist_2.jpg" alt="Mr Matt Cherko" onerror="this.style.display='none'; this.parentElement.textContent='MC';">
+                    </div>
                     <div>
                         <div class="faculty-name">Mr Matt Cherko, MBBS, FRCS (ORL-HNS)</div>
                         <div class="faculty-role">Consultant ENT Surgeon</div>
@@ -1237,7 +1283,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">BC</div>
+                    <div class="faculty-initials">
+                        <img src="Ben Cosway_2.jpg" alt="Mr Ben Cosway" onerror="this.style.display='none'; this.parentElement.textContent='BC';">
+                    </div>
                     <div>
                         <div class="faculty-name">Mr Ben Cosway, BSc, MBBCh, MClinRes, FRCS (ORL-HNS)</div>
                         <div class="faculty-role">Consultant Laryngologist, Head, Neck &amp; Thyroid Surgeon</div>
@@ -1246,7 +1294,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">JR</div>
+                    <div class="faculty-initials">
+                        <img src="Justin Roe_2.jpg" alt="Prof. Justin Roe" onerror="this.style.display='none'; this.parentElement.textContent='JR';">
+                    </div>
                     <div>
                         <div class="faculty-name">Prof. Justin Roe, MBE, PhD, FRCSLT</div>
                         <div class="faculty-role">Consultant &amp; Professional Lead for Speech &amp; Language Therapy</div>
@@ -1255,7 +1305,9 @@
                 </div>
 
                 <div class="faculty-card">
-                    <div class="faculty-initials">SH</div>
+                    <div class="faculty-initials">
+                        <img src="faculty-hey.jpg" alt="Miss Shiying Hey" onerror="this.style.display='none'; this.parentElement.textContent='SH';">
+                    </div>
                     <div>
                         <div class="faculty-name">Miss Shiying Hey, MBChB, PG Dip ClinEd, MFSTEd, FRCS (ORL-HNS)</div>
                         <div class="faculty-role">Consultant ENT Surgeon &amp; Laryngologist</div>
@@ -1282,7 +1334,7 @@
                         <h3>3rd Midlands Laryngology Course</h3>
                         <p>Welcomed international faculty from the USA, Europe, and the Middle East alongside leading UK specialists. Awarded 13 ENT UK CPD points (dissectors) with 36 completed delegate feedback forms.</p>
                     </div>
-                    <a href="programmes/3rd-mlc-programme-2026.pdf" target="_blank" rel="noopener" class="pdf-link">📄 View 2026 Programme (PDF)</a>
+                    <a href="3rd-mlc-programme-2026.pdf" target="_blank" rel="noopener" class="pdf-link">📄 View 2026 Programme (PDF)</a>
                 </div>
 
                 <div class="edition-card">
@@ -1291,7 +1343,7 @@
                         <h3>2nd Midlands Laryngology Workshop</h3>
                         <p>Delivered 12 specialist lectures, two challenging-case panels, and four rotating animal larynx stations with faculty from the UK, Singapore, India, Austria, and Oman—achieving a 100% feedback response rate.</p>
                     </div>
-                    <a href="programmes/2nd-mlw-programme-2025.pdf" target="_blank" rel="noopener" class="pdf-link">📄 View 2025 Programme (PDF)</a>
+                    <a href="2nd-mlw-programme-2025.pdf" target="_blank" rel="noopener" class="pdf-link">📄 View 2025 Programme (PDF)</a>
                 </div>
 
                 <div class="edition-card">
@@ -1316,55 +1368,55 @@
             <div class="gallery-grid" id="galleryGrid">
                 <!-- 3rd MLC -->
                 <div class="gallery-item" data-edition="mlc3" onclick="openLightbox(this)">
-                    <img src="images/mlc3-group.jpg" alt="3rd MLC Cohort & Faculty Group Photo">
+                    <img src="mlc3-group.jpg" alt="3rd MLC Cohort & Faculty Group Photo">
                     <div class="gallery-caption"><span>3rd MLC • June 2026</span>Delegates &amp; International Faculty at KARL STORZ TTC</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc3" onclick="openLightbox(this)">
-                    <img src="images/mlc3-co2.jpg" alt="3rd MLC CO2 Laser & VITOM Station">
+                    <img src="mlc3-co2.jpg" alt="3rd MLC CO2 Laser & VITOM Station">
                     <div class="gallery-caption"><span>3rd MLC • Day 2 Practical</span>Hands-On CO₂ Laser &amp; VITOM Microlaryngoscopy</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc3" onclick="openLightbox(this)">
-                    <img src="images/mlc3-dissection.jpg" alt="3rd MLC Supervised Laryngeal Dissection">
+                    <img src="mlc3-dissection.jpg" alt="3rd MLC Supervised Laryngeal Dissection">
                     <div class="gallery-caption"><span>3rd MLC • Day 2 Practical</span>Supervised Porcine Laryngeal Framework Dissection</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc3" onclick="openLightbox(this)">
-                    <img src="images/mlc3-injection.jpg" alt="3rd MLC Injection Laryngoplasty Simulation">
+                    <img src="mlc3-injection.jpg" alt="3rd MLC Injection Laryngoplasty Simulation">
                     <div class="gallery-caption"><span>3rd MLC • Day 2 Practical</span>Endoscopic-Guided Injection Laryngoplasty</div>
                 </div>
 
                 <!-- 2nd MLW -->
                 <div class="gallery-item" data-edition="mlc2" onclick="openLightbox(this)">
-                    <img src="images/mlc2-group.jpg" alt="2nd MLW Cohort Group Photo">
+                    <img src="mlc2-group.jpg" alt="2nd MLW Cohort Group Photo">
                     <div class="gallery-caption"><span>2nd MLW • July 2025</span>Course Cohort &amp; Faculty at KARL STORZ Slough</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc2" onclick="openLightbox(this)">
-                    <img src="images/mlc2-laser.jpg" alt="2nd MLW CO2 Laser Suite">
+                    <img src="mlc2-laser.jpg" alt="2nd MLW CO2 Laser Suite">
                     <div class="gallery-caption"><span>2nd MLW • Day 2 Practical</span>CO₂ Laser Microlaryngoscopy Training Suite</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc2" onclick="openLightbox(this)">
-                    <img src="images/mlc2-injection.jpg" alt="2nd MLW Percutaneous Injection Simulation">
+                    <img src="mlc2-injection.jpg" alt="2nd MLW Percutaneous Injection Simulation">
                     <div class="gallery-caption"><span>2nd MLW • Day 2 Practical</span>Percutaneous Injection Laryngoplasty Practice</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc2" onclick="openLightbox(this)">
-                    <img src="images/mlc2-faculty.jpg" alt="2nd MLW Faculty">
+                    <img src="mlc2-faculty.jpg" alt="2nd MLW Faculty">
                     <div class="gallery-caption"><span>2nd MLW • Faculty</span>National &amp; International Teaching Faculty</div>
                 </div>
 
                 <!-- 1st MLC -->
                 <div class="gallery-item" data-edition="mlc1" onclick="openLightbox(this)">
-                    <img src="images/mlc1-group.jpg" alt="1st MLC Cohort Group Photo">
+                    <img src="mlc1-group.jpg" alt="1st MLC Cohort Group Photo">
                     <div class="gallery-caption"><span>1st MLC • Inaugural</span>Foundational Course Delegates &amp; Faculty</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc1" onclick="openLightbox(this)">
-                    <img src="images/mlc1-dissection.jpg" alt="1st MLC Hands-On Dissection">
+                    <img src="mlc1-dissection.jpg" alt="1st MLC Hands-On Dissection">
                     <div class="gallery-caption"><span>1st MLC • Practical Lab</span>Small-Group Laryngeal Framework Dissection</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc1" onclick="openLightbox(this)">
-                    <img src="images/mlc1-injection.jpg" alt="1st MLC Endoscopic Simulation">
+                    <img src="mlc1-injection.jpg" alt="1st MLC Endoscopic Simulation">
                     <div class="gallery-caption"><span>1st MLC • Practical Lab</span>Supervised Endoscopic Simulation Training</div>
                 </div>
                 <div class="gallery-item" data-edition="mlc1" onclick="openLightbox(this)">
-                    <img src="images/mlc1-panel.jpg" alt="1st MLC Panel Discussion">
+                    <img src="mlc1-panel.jpg" alt="1st MLC Panel Discussion">
                     <div class="gallery-caption"><span>1st MLC • Day 1</span>Interactive Laryngology Case Discussion</div>
                 </div>
             </div>
@@ -1388,7 +1440,7 @@
             <div class="section-header">
                 <span class="section-kicker">2027 Registration</span>
                 <h2>Delegate Categories &amp; Fees</h2>
-                <p>Dissector places are strictly limited to 24 delegates on a first-come, first-served basis to preserve our small-group faculty ratio. ENT UK CPD accreditation application will be submitted for 2027.</p>
+                <p>Dissector places are strictly limited to 24 delegates on a first-come, first-served basis to preserve our small-group faculty ratio. The <strong>£300 early-bird dissector rate</strong> runs through the <strong>end of February 2027</strong>, moving to the <strong>£400 standard dissector rate from 1 March 2027</strong>. ENT UK CPD accreditation application will be submitted for 2027.</p>
             </div>
 
             <div class="pricing-grid">
@@ -1396,7 +1448,7 @@
                     <div class="featured-ribbon">Early-Bird Rate</div>
                     <div class="price-tier">Dissector — Early Bird</div>
                     <div class="price-amount">£300</div>
-                    <div class="price-deadline">Valid through 31 December 2026</div>
+                    <div class="price-deadline">Valid through end of February 2027</div>
                     <ul class="check-list">
                         <li>Full access to Day 1 didactic lectures &amp; case panels</li>
                         <li>Full hands-on participation across all 4 Day 2 surgical stations</li>
@@ -1408,7 +1460,7 @@
                 <div class="price-card">
                     <div class="price-tier">Dissector — Standard</div>
                     <div class="price-amount">£400</div>
-                    <div class="price-deadline">Effective 1 January 2027 (Subject to 24-place cap)</div>
+                    <div class="price-deadline">Effective 1 March 2027 (Subject to 24-place cap)</div>
                     <ul class="check-list">
                         <li>Full access to Day 1 didactic lectures &amp; case panels</li>
                         <li>Full hands-on participation across all 4 Day 2 surgical stations</li>
@@ -1433,13 +1485,10 @@
             <!-- TicketTailor Embed Container -->
             <div class="tickettailor-box" id="tickettailor-container">
                 <h3>Online Ticket Checkout (2027)</h3>
-                <p>Our automated TicketTailor booking portal enforces the 24-dissector capacity cap and 31 December 2026 early-bird deadline in real time.</p>
-                
-                <!-- PASTE YOUR TICKETTAILOR EMBED CODE BELOW THIS LINE -->
+                <p>Book your place directly below via TicketTailor (24-dissector capacity enforced; £300 early-bird available through the end of February 2027, £400 standard rate from 1 March 2027).</p>
+
                 <!-- Ticket Tailor Widget. Paste this into your website where you want the widget to appear. Do not change the code or the widget may not work properly. -->
-<div class="tt-widget"><div class="tt-widget-fallback"><p><a href="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" target="_blank">Click here to buy tickets</a><br /><small><a href="https://www.tickettailor.com?rf=wdg_365034" class="tt-widget-powered">Sell tickets online with Ticket Tailor</a></small></p></div><script src="https://cdn.tickettailor.com/js/widgets/min/widget.js" data-url="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" data-type="inline" data-inline-minimal="true" data-inline-show-logo="false" data-inline-bg-fill="true" data-inline-inherit-ref-from-url-param="" data-inline-ref="website_widget"></script></div><!-- End of Ticket Tailor Widget -->
-              
-                <!-- PASTE YOUR TICKETTAILOR EMBED CODE ABOVE THIS LINE -->
+                <div class="tt-widget"><div class="tt-widget-fallback"><p><a href="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" target="_blank">Click here to buy tickets</a><br /><small><a href="https://www.tickettailor.com?rf=wdg_365034" class="tt-widget-powered">Sell tickets online with Ticket Tailor</a></small></p></div><script src="https://cdn.tickettailor.com/js/widgets/min/widget.js" data-url="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" data-type="inline" data-inline-minimal="true" data-inline-show-logo="false" data-inline-bg-fill="true" data-inline-inherit-ref-from-url-param="" data-inline-ref="website_widget"></script></div><!-- End of Ticket Tailor Widget -->
             </div>
         </div>
     </section>
@@ -1503,7 +1552,7 @@
                     <div class="footer-title">Quick Navigation</div>
                     <ul class="footer-links">
                         <li><a href="#curriculum">2027 Curriculum &amp; Stations</a></li>
-                        <li><a href="#leadership">Directors &amp; Faculty</a></li>
+                        <li><a href="#leadership">Directors, Chairs &amp; Faculty</a></li>
                         <li><a href="#legacy">Past Courses Archive</a></li>
                         <li><a href="#register">Fees &amp; Registration</a></li>
                         <li><a href="#venue">Venue &amp; Parking</a></li>
@@ -1511,16 +1560,16 @@
                 </div>
 
                 <div>
-                    <div class="footer-title">Contact &amp; Clinical Practice</div>
+                    <div class="footer-title">Contact &amp; Course Office</div>
                     <ul class="footer-links">
                         <li><a href="mailto:secretary@entsurgery.org">secretary@entsurgery.org</a></li>
-                        <li><a href="https://www.thebidayeentsurgery.com" target="_blank" rel="noopener">Mr Rohan Bidaye — Private Practice ↗</a></li>
+                        <li><a href="https://midlandslaryngology.com" target="_blank" rel="noopener">midlandslaryngology.com ↗</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <span>© 2026–2027 Midlands Laryngology Course • Bidaye ENT Surgery Ltd. All rights reserved.</span>
+                <span>© 2026–2027 Midlands Laryngology Course • midlandslaryngology.com. All rights reserved.</span>
                 <span>4th Edition: 1–2 July 2027 • Slough, United Kingdom</span>
             </div>
         </div>
@@ -1559,7 +1608,7 @@
         // Lightbox Preview
         function openLightbox(el) {
             const img = el.querySelector('img');
-            if (!img) return;
+            if (!img || img.style.display === 'none') return;
             document.getElementById('lightboxImg').src = img.src;
             document.getElementById('lightboxCap').textContent = el.querySelector('.gallery-caption').textContent;
             document.getElementById('lightbox').classList.add('open');
