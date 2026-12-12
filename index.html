@@ -518,7 +518,7 @@
             border-radius: var(--radius-md);
             padding: 20px;
             display: flex;
-            align-items: center;
+            align-items: flex-start;
             gap: 16px;
             box-shadow: var(--shadow-sm);
         }
@@ -551,11 +551,19 @@
             font-weight: 700;
             font-size: 1rem;
             color: var(--navy-deep);
+            margin-bottom: 4px;
+        }
+
+        .faculty-role {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--blue-accent);
+            line-height: 1.35;
             margin-bottom: 3px;
         }
 
         .faculty-affiliation {
-            font-size: 0.88rem;
+            font-size: 0.85rem;
             color: var(--text-muted);
             line-height: 1.4;
         }
@@ -1025,7 +1033,7 @@
                     </div>
                     <div class="director-row">
                         <span>Scientific Advisors</span>
-                        <strong>Prof Bindy Sahota • Prof Taran Tatla • Prof Nirmal Kumar</strong>
+                        <strong>Prof. Bindy Sahota • Prof. Taran Tatla • Prof. B. Nirmal Kumar</strong>
                     </div>
                 </div>
             </div>
@@ -1097,7 +1105,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-kicker">Organising Committee &amp; Faculty</span>
-                <h2>Course Leadership &amp; Confirmed Faculty</h2>
+                <h2>Course Leadership &amp; Faculty</h2>
                 <p>Bringing together experienced UK and international laryngologists, airway and voice surgeons, and speech &amp; language pathology specialists.</p>
             </div>
 
@@ -1121,21 +1129,21 @@
                 <div class="leader-card">
                     <div class="leader-avatar">BS</div>
                     <div class="leader-role">Scientific Advisor</div>
-                    <div class="leader-name">Prof Bindy Sahota</div>
+                    <div class="leader-name">Prof. Bindy Sahota</div>
                     <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
                 </div>
 
                 <div class="leader-card">
                     <div class="leader-avatar">TT</div>
                     <div class="leader-role">Scientific Advisor</div>
-                    <div class="leader-name">Prof Taran Tatla</div>
+                    <div class="leader-name">Prof. Taran Tatla</div>
                     <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
                 </div>
 
                 <div class="leader-card">
                     <div class="leader-avatar">NK</div>
                     <div class="leader-role">Scientific Advisor</div>
-                    <div class="leader-name">Prof Nirmal Kumar</div>
+                    <div class="leader-name">Prof. B. Nirmal Kumar</div>
                     <span class="leader-link" style="text-decoration:none; color:var(--text-muted);">Advisory Board</span>
                 </div>
             </div>
@@ -1146,15 +1154,17 @@
                 <div class="faculty-card">
                     <div class="faculty-initials">SG</div>
                     <div>
-                        <div class="faculty-name">Sachin Gandhi</div>
-                        <div class="faculty-affiliation">Dinanath Mangeshkar Hospital, Pune, India</div>
+                        <div class="faculty-name">Dr Sachin Gandhi, MS, FRCS</div>
+                        <div class="faculty-role">Director, Department of Laryngology</div>
+                        <div class="faculty-affiliation">Deenanath Mangeshkar Hospital, Pune, India</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">MS</div>
                     <div>
-                        <div class="faculty-name">Meet Sheth</div>
+                        <div class="faculty-name">Dr Meet Sheth</div>
+                        <div class="faculty-role">Otolaryngology &amp; Laryngology Specialist</div>
                         <div class="faculty-affiliation">Oman</div>
                     </div>
                 </div>
@@ -1162,31 +1172,35 @@
                 <div class="faculty-card">
                     <div class="faculty-initials">GM</div>
                     <div>
-                        <div class="faculty-name">Guan-Min Ho (Floyd)</div>
-                        <div class="faculty-affiliation">Taiwan &amp; Austria • Aprevent / VOIS Implant Founder</div>
+                        <div class="faculty-name">Prof. Dr. Guan-Min Ho (Floyd), MD, PhD</div>
+                        <div class="faculty-role">Otorhinolaryngologist • Co-Founder &amp; CEO, APrevent Medical</div>
+                        <div class="faculty-affiliation">Taiwan &amp; Austria</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">TY</div>
                     <div>
-                        <div class="faculty-name">Taner Yilmaz</div>
-                        <div class="faculty-affiliation">Turkey</div>
+                        <div class="faculty-name">Prof. Dr. Taner Yılmaz, MD</div>
+                        <div class="faculty-role">Professor of Otorhinolaryngology–Head &amp; Neck Surgery</div>
+                        <div class="faculty-affiliation">Hacettepe University Hospitals, Ankara, Turkey</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">ES</div>
                     <div>
-                        <div class="faculty-name">Elisabeth Sjögren</div>
-                        <div class="faculty-affiliation">Leiden University, The Netherlands</div>
+                        <div class="faculty-name">Prof. Dr. Elisabeth Sjögren, MD, PhD</div>
+                        <div class="faculty-role">Laryngologist &amp; ENT Surgeon</div>
+                        <div class="faculty-affiliation">Leiden University Medical Center, The Netherlands</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">BP</div>
                     <div>
-                        <div class="faculty-name">Bimantha Perera</div>
+                        <div class="faculty-name">Dr Bimantha Perera</div>
+                        <div class="faculty-role">Consultant ENT &amp; Head and Neck Surgeon</div>
                         <div class="faculty-affiliation">Sri Lanka</div>
                     </div>
                 </div>
@@ -1198,48 +1212,54 @@
                 <div class="faculty-card">
                     <div class="faculty-initials">NP</div>
                     <div>
-                        <div class="faculty-name">Nimesh Patel</div>
-                        <div class="faculty-affiliation">Southampton, UK</div>
+                        <div class="faculty-name">Mr Nimesh Patel, MBChB, MSc, FRCS (ORL-HNS)</div>
+                        <div class="faculty-role">Consultant ENT, Head &amp; Neck &amp; Laryngology Surgeon</div>
+                        <div class="faculty-affiliation">University Hospital Southampton NHS Foundation Trust, UK</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">DC</div>
                     <div>
-                        <div class="faculty-name">Declan Costello</div>
-                        <div class="faculty-affiliation">Wexham Park, UK</div>
+                        <div class="faculty-name">Mr Declan Costello, MA, MBBS, FRCS (ORL-HNS)</div>
+                        <div class="faculty-role">Consultant ENT Surgeon &amp; Laryngologist</div>
+                        <div class="faculty-affiliation">Frimley Health NHS Foundation Trust (Wexham Park), UK</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">MC</div>
                     <div>
-                        <div class="faculty-name">Matt Cherko</div>
-                        <div class="faculty-affiliation">Reading, UK</div>
+                        <div class="faculty-name">Mr Matt Cherko, MBBS, FRCS (ORL-HNS)</div>
+                        <div class="faculty-role">Consultant ENT Surgeon</div>
+                        <div class="faculty-affiliation">Royal Berkshire Hospital &amp; The ENT Consultancy, Reading, UK</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">BC</div>
                     <div>
-                        <div class="faculty-name">Ben Cosway</div>
-                        <div class="faculty-affiliation">Newcastle, UK</div>
+                        <div class="faculty-name">Mr Ben Cosway, BSc, MBBCh, MClinRes, FRCS (ORL-HNS)</div>
+                        <div class="faculty-role">Consultant Laryngologist, Head, Neck &amp; Thyroid Surgeon</div>
+                        <div class="faculty-affiliation">Newcastle Hospitals, UK</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">JR</div>
                     <div>
-                        <div class="faculty-name">Justin Roe</div>
-                        <div class="faculty-affiliation">Speech &amp; Language Therapist • The Royal Marsden, UK</div>
+                        <div class="faculty-name">Prof. Justin Roe, MBE, PhD, FRCSLT</div>
+                        <div class="faculty-role">Consultant &amp; Professional Lead for Speech &amp; Language Therapy</div>
+                        <div class="faculty-affiliation">The Royal Marsden NHS Foundation Trust • Imperial College London, UK</div>
                     </div>
                 </div>
 
                 <div class="faculty-card">
                     <div class="faculty-initials">SH</div>
                     <div>
-                        <div class="faculty-name">Shiying Hey</div>
-                        <div class="faculty-affiliation">Guy's and St Thomas', London, UK</div>
+                        <div class="faculty-name">Miss Shiying Hey, MBChB, PG Dip ClinEd, MFSTEd, FRCS (ORL-HNS)</div>
+                        <div class="faculty-role">Consultant ENT Surgeon &amp; Laryngologist</div>
+                        <div class="faculty-affiliation">Guy's and St Thomas' NHS Foundation Trust, London, UK</div>
                     </div>
                 </div>
             </div>
