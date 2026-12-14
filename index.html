@@ -10,7 +10,7 @@
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -107,7 +107,7 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 24px;
+            gap: 22px;
         }
 
         .nav-links a {
@@ -434,7 +434,7 @@
             color: var(--text-muted);
         }
 
-        /* --- Leadership, Chairs & Faculty --- */
+        /* --- Leadership, Scientific Advisors & Faculty --- */
         .leadership-grid {
             display: grid;
             grid-template-columns: repeat(5, 1fr);
@@ -887,6 +887,79 @@
             border: 0;
         }
 
+        /* --- Accreditation & Supporting Partners --- */
+        .accreditation-banner {
+            background: var(--white);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            margin-bottom: 36px;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .accreditation-logo-box {
+            width: 180px;
+            height: 92px;
+            background: var(--white);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            flex-shrink: 0;
+        }
+
+        .accreditation-logo-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .sponsors-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 18px;
+        }
+
+        .sponsor-card {
+            background: var(--white);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px 14px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .sponsor-logo-wrap {
+            width: 100%;
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        .sponsor-logo-wrap img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .sponsor-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--navy-deep);
+        }
+
         /* --- Footer --- */
         footer {
             background: var(--navy-deep);
@@ -971,15 +1044,15 @@
 
         /* --- Responsive --- */
         @media (max-width: 960px) {
-            .hero-grid, .days-grid, .venue-grid, .footer-grid { grid-template-columns: 1fr; }
+            .hero-grid, .days-grid, .venue-grid, .footer-grid, .accreditation-banner { grid-template-columns: 1fr; flex-direction: column; text-align: center; }
             .stations-grid, .gallery-grid, .faculty-grid { grid-template-columns: repeat(2, 1fr); }
-            .leadership-grid { grid-template-columns: repeat(2, 1fr); }
+            .leadership-grid, .sponsors-grid { grid-template-columns: repeat(2, 1fr); }
             .editions-summary, .pricing-grid { grid-template-columns: 1fr; }
             .nav-links { display: none; }
         }
 
         @media (max-width: 600px) {
-            .hero-meta-grid, .stations-grid, .leadership-grid, .gallery-grid, .faculty-grid { grid-template-columns: 1fr; }
+            .hero-meta-grid, .stations-grid, .leadership-grid, .gallery-grid, .faculty-grid, .sponsors-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -998,8 +1071,9 @@
 
             <div class="nav-links">
                 <a href="#curriculum">2027 Curriculum</a>
-                <a href="#leadership">Chairs &amp; Faculty</a>
+                <a href="#leadership">Advisors &amp; Faculty</a>
                 <a href="#legacy">Past Courses</a>
+                <a href="#partners">Accreditation &amp; Partners</a>
                 <a href="#venue">Venue &amp; Travel</a>
                 <a href="#register" class="nav-cta">Register Now</a>
             </div>
@@ -1040,19 +1114,19 @@
             <div class="hero-card">
                 <img src="larynx-logo.png" alt="Midlands Laryngology Emblem" class="hero-crest-img">
                 <h3>Course Leadership</h3>
-                <p>Directed by UK consultant laryngologists alongside ENT UK leadership and scientific chairs.</p>
+                <p>Directed by UK consultant laryngologists alongside our scientific advisors.</p>
                 <div class="director-list">
                     <div class="director-row">
                         <span>Course Director</span>
-                        <strong>Mr Rohan Bidaye</strong>
+                        <strong>Mr Rohan Bidaye, FRCS (ORL-HNS), DOHNS</strong>
                     </div>
                     <div class="director-row">
                         <span>Course Co-Director</span>
-                        <strong>Mr Mriganka De</strong>
+                        <strong>Mr Mriganka De, FRCS (ORL-HNS)</strong>
                     </div>
                     <div class="director-row">
-                        <span>Chairs</span>
-                        <strong>Prof. Bindy Sahota • Prof. Taran Tatla (ENT UK President) • Prof. B. Nirmal Kumar (ENT UK Foundation)</strong>
+                        <span>Scientific Advisors</span>
+                        <strong>Prof. Bindy Sahota • Prof. Taran Tatla • Prof. B. Nirmal Kumar</strong>
                     </div>
                 </div>
             </div>
@@ -1119,13 +1193,13 @@
         </div>
     </section>
 
-    <!-- Leadership, Chairs & Faculty -->
+    <!-- Leadership, Scientific Advisors & Faculty -->
     <section id="leadership" class="section-alt">
         <div class="container">
             <div class="section-header">
-                <span class="section-kicker">Organising Committee, Chairs &amp; Faculty</span>
-                <h2>Course Directors, Chairs &amp; Faculty</h2>
-                <p>Bringing together experienced UK and international laryngologists, airway and voice surgeons, ENT UK leadership, and speech &amp; language pathology specialists.</p>
+                <span class="section-kicker">Organising Committee, Advisors &amp; Faculty</span>
+                <h2>Course Leadership, Scientific Advisors &amp; Faculty</h2>
+                <p>Bringing together experienced UK and international laryngologists, airway and voice surgeons, scientific advisors, and multidisciplinary specialists.</p>
             </div>
 
             <div class="leadership-grid">
@@ -1134,7 +1208,7 @@
                         <img src="bidaye.jpg" alt="Mr Rohan Bidaye" onerror="this.style.display='none'; this.parentElement.textContent='RB';">
                     </div>
                     <div class="leader-role">Course Director</div>
-                    <div class="leader-name">Mr Rohan Bidaye</div>
+                    <div class="leader-name">Mr Rohan Bidaye, FRCS (ORL-HNS), DOHNS</div>
                     <div class="leader-detail">Consultant ENT Surgeon &amp; Laryngologist • midlandslaryngology.com</div>
                     <a href="https://midlandslaryngology.com" target="_blank" rel="noopener" class="leader-link">Course Website ↗</a>
                 </div>
@@ -1152,27 +1226,27 @@
                     <div class="leader-avatar">
                         <img src="sahota.jpg" alt="Prof. Bindy Sahota" onerror="this.style.display='none'; this.parentElement.textContent='BS';">
                     </div>
-                    <div class="leader-role">Chair</div>
+                    <div class="leader-role">Scientific Advisor</div>
                     <div class="leader-name">Prof. Bindy Sahota, MD, FRCS (ORL-HNS)</div>
-                    <div class="leader-detail">Professor &amp; Consultant ENT, Head &amp; Neck &amp; Robotic Surgeon • Spire Leicester &amp; Nuffield Health Leicester, UK</div>
+                    <div class="leader-detail">Professor &amp; Consultant ENT, Head &amp; Neck &amp; Robotic Surgeon • UK</div>
                 </div>
 
                 <div class="leader-card">
                     <div class="leader-avatar">
                         <img src="tatla.jpg" alt="Prof. Taran Tatla" onerror="this.style.display='none'; this.parentElement.textContent='TT';">
                     </div>
-                    <div class="leader-role">Chair • ENT UK President</div>
+                    <div class="leader-role">Scientific Advisor</div>
                     <div class="leader-name">Prof. Taran Tatla, PhD, FRCS (ORL-HNS)</div>
-                    <div class="leader-detail">President, ENT UK • Consultant ENT, Head &amp; Neck Surgeon • London North West University Healthcare NHS Trust, UK</div>
+                    <div class="leader-detail">Consultant ENT, Head &amp; Neck Surgeon • London North West University Healthcare NHS Trust, UK</div>
                 </div>
 
                 <div class="leader-card">
                     <div class="leader-avatar">
                         <img src="kumar.jpg" alt="Prof. B. Nirmal Kumar" onerror="this.style.display='none'; this.parentElement.textContent='NK';">
                     </div>
-                    <div class="leader-role">Chair • ENT UK Foundation</div>
+                    <div class="leader-role">Scientific Advisor</div>
                     <div class="leader-name">Prof. B. Nirmal Kumar</div>
-                    <div class="leader-detail">Chair, ENT UK Foundation &amp; Former ENT UK President • Consultant ENT Surgeon • Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust, UK</div>
+                    <div class="leader-detail">Consultant ENT Surgeon • Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust, UK</div>
                 </div>
             </div>
 
@@ -1192,12 +1266,12 @@
 
                 <div class="faculty-card">
                     <div class="faculty-initials">
-                        <img src="sheth.jpg" alt="Dr Meet Sheth" onerror="this.style.display='none'; this.parentElement.textContent='MS';">
+                        <img src="sheth.jpg" alt="Dr Meet Chetan Sheth" onerror="this.style.display='none'; this.parentElement.textContent='MS';">
                     </div>
                     <div>
-                        <div class="faculty-name">Dr Meet Sheth</div>
-                        <div class="faculty-role">Otolaryngology &amp; Laryngology Specialist</div>
-                        <div class="faculty-affiliation">Oman</div>
+                        <div class="faculty-name">Dr Meet Chetan Sheth, MS (Otolaryngology – Head and Neck Surgery)</div>
+                        <div class="faculty-role">Fellowship-Trained Laryngology &amp; ENT Specialist</div>
+                        <div class="faculty-affiliation">Medical City for Military and Security Services (MCMSS), Muscat, Oman</div>
                     </div>
                 </div>
 
@@ -1236,12 +1310,12 @@
 
                 <div class="faculty-card">
                     <div class="faculty-initials">
-                        <img src="parera.jpg" alt="Dr Bimantha Perera" onerror="this.style.display='none'; this.parentElement.textContent='BP';">
+                        <img src="perera.jpg" alt="Dr Bimantha Perera" onerror="this.style.display='none'; this.parentElement.textContent='BP';">
                     </div>
                     <div>
-                        <div class="faculty-name">Dr Bimantha Perera</div>
-                        <div class="faculty-role">Consultant ENT &amp; Head and Neck Surgeon</div>
-                        <div class="faculty-affiliation">Sri Lanka</div>
+                        <div class="faculty-name">Dr Bimantha Perera, MBBS, MD, DOHNS (UK)</div>
+                        <div class="faculty-role">Consultant Otorhinolaryngologist / ENT &amp; Head and Neck Surgeon • Co-Editor, Ceylon Journal of Otolaryngology</div>
+                        <div class="faculty-affiliation">University Hospital Kotelawala Defence University (KDU), Sri Lanka</div>
                     </div>
                 </div>
             </div>
@@ -1249,6 +1323,28 @@
             <!-- UK Faculty -->
             <h3 class="faculty-group-heading">UK Faculty</h3>
             <div class="faculty-grid" style="margin-bottom:0;">
+                <div class="faculty-card">
+                    <div class="faculty-initials">
+                        <img src="yaghchi.jpg" alt="Mr Chadwan Al Yaghchi" onerror="this.style.display='none'; this.parentElement.textContent='CA';">
+                    </div>
+                    <div>
+                        <div class="faculty-name">Mr Chadwan Al Yaghchi, MD, PhD, FRCS (ORL-HNS), DOHNS</div>
+                        <div class="faculty-role">President, British Laryngological Association (BLA) • Consultant Laryngologist &amp; ENT Surgeon</div>
+                        <div class="faculty-affiliation">Imperial College Healthcare NHS Trust (Charing Cross Hospital) &amp; London, UK</div>
+                    </div>
+                </div>
+
+                <div class="faculty-card">
+                    <div class="faculty-initials">
+                        <img src="steptoe.jpg" alt="Hayley Steptoe" onerror="this.style.display='none'; this.parentElement.textContent='HS';">
+                    </div>
+                    <div>
+                        <div class="faculty-name">Hayley Steptoe, MSc</div>
+                        <div class="faculty-role">President Elect, British Association of Head and Neck Oncology Nurses (BAHNON) • Head and Neck Cancer Advanced Clinical Practitioner</div>
+                        <div class="faculty-affiliation">Kettering General Hospital, UK</div>
+                    </div>
+                </div>
+
                 <div class="faculty-card">
                     <div class="faculty-initials">
                         <img src="patel.jpg" alt="Mr Nimesh Patel" onerror="this.style.display='none'; this.parentElement.textContent='NP';">
@@ -1434,13 +1530,73 @@
         </div>
     </section>
 
+    <!-- Accreditation & Supporting Partners -->
+    <section id="partners" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">Accreditation &amp; Support</span>
+                <h2>Accreditation &amp; Supporting Partners</h2>
+                <p>Accredited by the Asia-Pacific Laryngology Association (APLA), with supporting sponsors, equipment and educational partners who have supported past editions and confirmed their support for 2027.</p>
+            </div>
+
+            <div class="accreditation-banner">
+                <div class="accreditation-logo-box">
+                    <img src="apla.jpg" alt="Asia-Pacific Laryngology Association (APLA)" onerror="this.style.display='none'; this.parentElement.innerHTML='<strong>APLA</strong>';">
+                </div>
+                <div>
+                    <div class="edition-year">Course Accreditation</div>
+                    <h3 style="font-size:1.2rem; color:var(--navy-deep); margin-bottom:6px;">Accredited by the Asia-Pacific Laryngology Association (APLA)</h3>
+                    <p style="color:var(--text-muted); font-size:0.94rem;">Our course is accredited by the Asia-Pacific Laryngology Association (APLA). An application for accreditation and CPD points has also been submitted to ENT UK; the ENT UK badge will be added once confirmation is received.</p>
+                </div>
+            </div>
+
+            <h3 class="faculty-group-heading">Supporting Sponsors, Equipment &amp; Educational Partners</h3>
+            <div class="sponsors-grid">
+                <div class="sponsor-card">
+                    <div class="sponsor-logo-wrap">
+                        <img src="storz.png" alt="KARL STORZ" onerror="this.style.display='none'; this.parentElement.innerHTML='<strong>KARL STORZ</strong>';">
+                    </div>
+                    <div class="sponsor-name">KARL STORZ</div>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo-wrap">
+                        <img src="dp-medical.jpg" alt="DP Medical" onerror="this.style.display='none'; this.parentElement.innerHTML='<strong>DP Medical</strong>';">
+                    </div>
+                    <div class="sponsor-name">DP Medical</div>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo-wrap">
+                        <img src="soluvos.jpg" alt="Soluvos Medical" onerror="this.style.display='none'; this.parentElement.innerHTML='<strong>Soluvos Medical</strong>';">
+                    </div>
+                    <div class="sponsor-name">Soluvos Medical</div>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo-wrap">
+                        <img src="lynton.png" alt="Lynton" onerror="this.style.display='none'; this.parentElement.innerHTML='<strong>Lynton</strong>';">
+                    </div>
+                    <div class="sponsor-name">Lynton</div>
+                </div>
+
+                <div class="sponsor-card">
+                    <div class="sponsor-logo-wrap">
+                        <img src="oceanmed.png" alt="OceanMed" onerror="this.style.display='none'; this.parentElement.innerHTML='<strong>OceanMed</strong>';">
+                    </div>
+                    <div class="sponsor-name">OceanMed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Registration & Fees -->
-    <section id="register" class="section-alt">
+    <section id="register">
         <div class="container">
             <div class="section-header">
                 <span class="section-kicker">2027 Registration</span>
                 <h2>Delegate Categories &amp; Fees</h2>
-                <p>Dissector places are strictly limited to 24 delegates on a first-come, first-served basis to preserve our small-group faculty ratio. The <strong>£300 early-bird dissector rate</strong> runs through the <strong>end of February 2027</strong>, moving to the <strong>£400 standard dissector rate from 1 March 2027</strong>. ENT UK CPD accreditation application will be submitted for 2027.</p>
+                <p>Dissector places are strictly limited to 24 delegates on a first-come, first-served basis to preserve our small-group faculty ratio. The <strong>£300 early-bird dissector rate</strong> runs through the <strong>end of February 2027</strong>, moving to the <strong>£400 standard dissector rate from 1 March 2027</strong>. Application for ENT UK accreditation and CPD points has been submitted for 2027.</p>
             </div>
 
             <div class="pricing-grid">
@@ -1488,13 +1644,13 @@
                 <p>Book your place directly below via TicketTailor (24-dissector capacity enforced; £300 early-bird available through the end of February 2027, £400 standard rate from 1 March 2027).</p>
 
                 <!-- Ticket Tailor Widget. Paste this into your website where you want the widget to appear. Do not change the code or the widget may not work properly. -->
-                <div class="tt-widget"><div class="tt-widget-fallback"><p><a href="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" target="_blank">Click here to buy tickets</a><br /><small><a href="https://www.tickettailor.com?rf=wdg_365034" class="tt-widget-powered">Sell tickets online with Ticket Tailor</a></small></p></div><script src="https://cdn.tickettailor.com/js/widgets/min/widget.js" data-url="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" data-type="inline" data-inline-minimal="true" data-inline-show-logo="false" data-inline-bg-fill="true" data-inline-inherit-ref-from-url-param="" data-inline-ref="website_widget"></script></div><!-- End of Ticket Tailor Widget -->
+                <div class="tt-widget"><div class="tt-widget-fallback"><p><a href="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&amp;show_search_filter=true&amp;show_date_filter=true&amp;show_sort=true" target="_blank">Click here to buy tickets</a><br /><small><a href="https://www.tickettailor.com?rf=wdg_365034" class="tt-widget-powered">Sell tickets online with Ticket Tailor</a></small></p></div><script src="https://cdn.tickettailor.com/js/widgets/min/widget.js" data-url="https://www.tickettailor.com/all-tickets/midlandslaryngologycourse/?ref=website_widget&amp;show_search_filter=true&amp;show_date_filter=true&amp;show_sort=true" data-type="inline" data-inline-minimal="true" data-inline-show-logo="false" data-inline-bg-fill="true" data-inline-inherit-ref-from-url-param="" data-inline-ref="website_widget"></script></div><!-- End of Ticket Tailor Widget -->
             </div>
         </div>
     </section>
 
     <!-- Venue & Travel -->
-    <section id="venue">
+    <section id="venue" class="section-alt">
         <div class="container">
             <div class="section-header">
                 <span class="section-kicker">Location &amp; Logistics</span>
@@ -1544,16 +1700,17 @@
             <div class="footer-grid">
                 <div>
                     <div class="footer-title">Midlands Laryngology Course</div>
-                    <p style="margin-bottom: 14px;">An independent postgraduate surgical training initiative dedicated to advancing practical skills in voice, airway, and swallowing disorders.</p>
-                    <p style="font-size: 0.82rem; color: #7D95B2;">Past editions supported by educational grants and equipment loans from KARL STORZ, DP Medical, Soluvos Medical, Lynton, and OceanMed.</p>
+                    <p style="margin-bottom: 14px;">An independent postgraduate surgical training initiative dedicated to advancing practical skills in voice, airway, and swallowing disorders. Accredited by APLA; application submitted to ENT UK.</p>
+                    <p style="font-size: 0.82rem; color: #7D95B2;">Supporting sponsors, equipment and educational partners (past editions and confirmed for 2027): KARL STORZ, DP Medical, Soluvos Medical, Lynton, and OceanMed.</p>
                 </div>
 
                 <div>
                     <div class="footer-title">Quick Navigation</div>
                     <ul class="footer-links">
                         <li><a href="#curriculum">2027 Curriculum &amp; Stations</a></li>
-                        <li><a href="#leadership">Directors, Chairs &amp; Faculty</a></li>
+                        <li><a href="#leadership">Advisors &amp; Faculty</a></li>
                         <li><a href="#legacy">Past Courses Archive</a></li>
+                        <li><a href="#partners">Accreditation &amp; Partners</a></li>
                         <li><a href="#register">Fees &amp; Registration</a></li>
                         <li><a href="#venue">Venue &amp; Parking</a></li>
                     </ul>
