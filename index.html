@@ -508,15 +508,6 @@
             font-size: 0.8rem;
             color: var(--text-muted);
             line-height: 1.38;
-            margin-bottom: 6px;
-        }
-
-        .leader-link {
-            font-size: 0.8rem;
-            color: var(--blue-accent);
-            font-weight: 500;
-            text-decoration: underline;
-            margin-top: auto;
         }
 
         .faculty-group-heading {
@@ -933,6 +924,7 @@
             display: grid;
             grid-template-columns: repeat(5, 1fr);
             gap: 18px;
+            align-items: stretch;
         }
 
         .sponsor-card {
@@ -943,28 +935,28 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
+            justify-content: space-between;
             text-align: center;
             box-shadow: var(--shadow-sm);
         }
 
         .sponsor-logo-wrap {
             width: 100%;
-            height: 76px;
+            height: 152px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
         .sponsor-logo-wrap img {
             max-width: 100%;
-            max-height: 100%;
+            max-height: 82px;
             object-fit: contain;
         }
 
-        .sponsor-logo-wrap--large {
-            height: 152px;
+        .sponsor-logo-wrap--large img {
+            max-height: 148px;
         }
 
         .sponsor-name {
@@ -1140,7 +1132,8 @@
                     </div>
                     <div class="director-row">
                         <span>Scientific Advisors</span>
-                        <strong class="advisor-line">Prof. Bindy Sahota • Prof. Taran Tatla (President, ENT UK)</strong>
+                        <strong class="advisor-line">Prof. Bindy Sahota</strong>
+                        <strong class="advisor-line">Prof. Taran Tatla (President, ENT UK)</strong>
                         <strong class="advisor-line">Prof. B. Nirmal Kumar (Foundation Chair, ENT UK Foundation)</strong>
                     </div>
                 </div>
@@ -1224,8 +1217,7 @@
                     </div>
                     <div class="leader-role">Course Director</div>
                     <div class="leader-name">Mr Rohan Bidaye, FRCS (ORL-HNS), DOHNS</div>
-                    <div class="leader-detail">Consultant ENT Surgeon &amp; Laryngologist • University Hospitals of Northamptonshire, UK • midlandslaryngology.com</div>
-                    <a href="https://midlandslaryngology.com" target="_blank" rel="noopener" class="leader-link">Course Website ↗</a>
+                    <div class="leader-detail">Consultant ENT Surgeon &amp; Laryngologist • University Hospitals of Northamptonshire, UK</div>
                 </div>
 
                 <div class="leader-card">
@@ -1281,12 +1273,12 @@
 
                 <div class="faculty-card">
                     <div class="faculty-initials">
-                        <img src="sheth.jpg" alt="Dr Meet Chetan Sheth" onerror="this.style.display='none'; this.parentElement.textContent='MS';">
+                        <img src="sjogren.jpg" alt="Prof. Dr. Elisabeth Sjögren" onerror="this.style.display='none'; this.parentElement.textContent='ES';">
                     </div>
                     <div>
-                        <div class="faculty-name">Dr Meet Chetan Sheth, MS</div>
-                        <div class="faculty-role">Fellowship-Trained Laryngology &amp; ENT Specialist</div>
-                        <div class="faculty-affiliation">Medical City for Military and Security Services (MCMSS), Muscat, Oman</div>
+                        <div class="faculty-name">Prof. Dr. Elisabeth Sjögren, MD, PhD</div>
+                        <div class="faculty-role">Laryngologist &amp; ENT Surgeon</div>
+                        <div class="faculty-affiliation">Leiden University Medical Center, The Netherlands</div>
                     </div>
                 </div>
 
@@ -1314,12 +1306,12 @@
 
                 <div class="faculty-card">
                     <div class="faculty-initials">
-                        <img src="sjogren.jpg" alt="Prof. Dr. Elisabeth Sjögren" onerror="this.style.display='none'; this.parentElement.textContent='ES';">
+                        <img src="sheth.jpg" alt="Dr Meet Chetan Sheth" onerror="this.style.display='none'; this.parentElement.textContent='MS';">
                     </div>
                     <div>
-                        <div class="faculty-name">Prof. Dr. Elisabeth Sjögren, MD, PhD</div>
-                        <div class="faculty-role">Laryngologist &amp; ENT Surgeon</div>
-                        <div class="faculty-affiliation">Leiden University Medical Center, The Netherlands</div>
+                        <div class="faculty-name">Dr Meet Chetan Sheth, MS</div>
+                        <div class="faculty-role">Fellowship-Trained Laryngology &amp; ENT Specialist</div>
+                        <div class="faculty-affiliation">Medical City for Military and Security Services (MCMSS), Muscat, Oman</div>
                     </div>
                 </div>
 
@@ -1351,12 +1343,12 @@
 
                 <div class="faculty-card">
                     <div class="faculty-initials">
-                        <img src="steptoe.jpg" alt="Hayley Steptoe" onerror="this.style.display='none'; this.parentElement.textContent='HS';">
+                        <img src="hey.jpg" alt="Miss Shiying Hey" onerror="this.style.display='none'; this.parentElement.textContent='SH';">
                     </div>
                     <div>
-                        <div class="faculty-name">Hayley Steptoe, MSc</div>
-                        <div class="faculty-role">President Elect, British Association of Head and Neck Oncology Nurses (BAHNON) • Head and Neck Cancer Advanced Clinical Practitioner</div>
-                        <div class="faculty-affiliation">University Hospitals of Northamptonshire, UK</div>
+                        <div class="faculty-name">Miss Shiying Hey, MBChB, PG Dip ClinEd, MFSTEd, FRCS (ORL-HNS)</div>
+                        <div class="faculty-role">Consultant ENT Surgeon &amp; Laryngologist</div>
+                        <div class="faculty-affiliation">Guy's and St Thomas' NHS Foundation Trust, London, UK</div>
                     </div>
                 </div>
 
@@ -1428,12 +1420,12 @@
 
                 <div class="faculty-card">
                     <div class="faculty-initials">
-                        <img src="hey.jpg" alt="Miss Shiying Hey" onerror="this.style.display='none'; this.parentElement.textContent='SH';">
+                        <img src="steptoe.jpg" alt="Miss Hayley Steptoe" onerror="this.style.display='none'; this.parentElement.textContent='HS';">
                     </div>
                     <div>
-                        <div class="faculty-name">Miss Shiying Hey, MBChB, PG Dip ClinEd, MFSTEd, FRCS (ORL-HNS)</div>
-                        <div class="faculty-role">Consultant ENT Surgeon &amp; Laryngologist</div>
-                        <div class="faculty-affiliation">Guy's and St Thomas' NHS Foundation Trust, London, UK</div>
+                        <div class="faculty-name">Miss Hayley Steptoe, MSc</div>
+                        <div class="faculty-role">President Elect, British Association of Head and Neck Oncology Nurses (BAHNON) • Head and Neck Cancer Advanced Clinical Practitioner</div>
+                        <div class="faculty-affiliation">University Hospitals of Northamptonshire, UK</div>
                     </div>
                 </div>
             </div>
